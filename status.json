@@ -1,11 +1,11 @@
 {
  "components": {
   "api": {
-   "ms": 914,
+   "ms": 1162,
    "up": true
   },
   "auth": {
-   "ms": 591,
+   "ms": 671,
    "up": true
   },
   "engine": {
@@ -13,7 +13,7 @@
    "up": true
   },
   "site": {
-   "ms": 945,
+   "ms": 1033,
    "up": true
   },
   "storage": {
@@ -989,10 +989,21 @@
     "site": 2,
     "storage": 2
    }
+  },
+  {
+   "d": "2026-12-09",
+   "n": 1,
+   "up": {
+    "api": 1,
+    "auth": 1,
+    "engine": 1,
+    "site": 1,
+    "storage": 1
+   }
   }
  ],
  "first_seen": "2026-09-12T22:02:32Z",
- "generated_at": "2026-12-08T16:35:33Z",
+ "generated_at": "2026-12-09T02:07:49Z",
  "samples": [
   {
    "api": 1,
@@ -1011,7 +1022,16 @@
    "site": 1,
    "storage": 1,
    "t": "2026-12-08T16:35:33Z"
+  },
+  {
+   "api": 1,
+   "auth": 1,
+   "engine": 1,
+   "ms": 1162,
+   "site": 1,
+   "storage": 1,
+   "t": "2026-12-09T02:07:49Z"
   }
  ],
- "total_samples": 398
+ "total_samples": 399
 }
