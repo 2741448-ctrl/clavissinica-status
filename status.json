@@ -1,11 +1,11 @@
 {
  "components": {
   "api": {
-   "ms": 995,
+   "ms": 1050,
    "up": true
   },
   "auth": {
-   "ms": 792,
+   "ms": 639,
    "up": true
   },
   "engine": {
@@ -13,7 +13,7 @@
    "up": true
   },
   "site": {
-   "ms": 1085,
+   "ms": 1047,
    "up": true
   },
   "storage": {
@@ -22,17 +22,6 @@
   }
  },
  "days": [
-  {
-   "d": "2026-09-16",
-   "n": 7,
-   "up": {
-    "api": 7,
-    "auth": 7,
-    "engine": 7,
-    "site": 7,
-    "storage": 7
-   }
-  },
   {
    "d": "2026-09-17",
    "n": 6,
@@ -1022,20 +1011,22 @@
     "site": 1,
     "storage": 1
    }
+  },
+  {
+   "d": "2026-12-16",
+   "n": 1,
+   "up": {
+    "api": 1,
+    "auth": 1,
+    "engine": 1,
+    "site": 1,
+    "storage": 1
+   }
   }
  ],
  "first_seen": "2026-09-12T22:02:32Z",
- "generated_at": "2026-12-15T08:53:54Z",
+ "generated_at": "2026-12-16T04:10:26Z",
  "samples": [
-  {
-   "api": 1,
-   "auth": 1,
-   "engine": 1,
-   "ms": 952,
-   "site": 1,
-   "storage": 1,
-   "t": "2026-12-14T11:29:39Z"
-  },
   {
    "api": 1,
    "auth": 1,
@@ -1044,7 +1035,16 @@
    "site": 1,
    "storage": 1,
    "t": "2026-12-15T08:53:54Z"
+  },
+  {
+   "api": 1,
+   "auth": 1,
+   "engine": 1,
+   "ms": 1050,
+   "site": 1,
+   "storage": 1,
+   "t": "2026-12-16T04:10:26Z"
   }
  ],
- "total_samples": 389
+ "total_samples": 383
 }
